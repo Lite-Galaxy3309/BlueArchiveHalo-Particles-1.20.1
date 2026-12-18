@@ -1,0 +1,120 @@
+{
+  "id": "millennium:arisu",
+  "orientation_mode": "locked",
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {},
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/aris_0.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.04,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {},
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/aris_1.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.06,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {},
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/aris_2.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.08,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {},
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/aris_3.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "animation": {
+    "offset": {
+      "y": [
+        {
+          "function": "sin",
+          "A": 0.01,
+          "omega": 0.5
+        }
+      ]
+    }
+  },
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 0.9
+  },
+  "damping": {
+    "linearFactor": 0.5,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0
+  }
+}

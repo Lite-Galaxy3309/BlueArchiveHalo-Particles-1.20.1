@@ -1,0 +1,187 @@
+{
+  "id": "abydos:shiroko",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "id": "ring_down",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.02,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "scale": 1.0,
+      "primitive": {
+        "type": "billboard",
+        "texture": "abydos:textures/halo/shiroko_0.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "ring_up",
+      "position": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.02,
+              "omega": 0.5,
+              "phi": 1
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 1
+          }
+        ]
+      },
+      "scale": 1.0,
+      "primitive": {
+        "type": "billboard",
+        "texture": "abydos:textures/halo/shiroko_1.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 1.5
+  },
+  "damping": {
+    "linearFactor": 0.8,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0
+  },
+  "startup": {
+    "id_overrides": {
+      "ring_down": {
+        "segments": [
+          {
+            "duration": 0.5,
+            "easing": "ease_out_cubic",
+            "offset": {
+              "from": [
+                0.0,
+                -0.1,
+                0.0
+              ]
+            },
+            "scale": {
+              "from": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "rotation": {
+              "from": [
+                90.0,
+                0.0,
+                0.0
+              ],
+              "degrees": [
+                -360,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      },
+      "ring_up": {
+        "segments": [
+          {
+            "duration": 0.7,
+            "easing": "ease_out_cubic",
+            "offset": {
+              "from": [
+                0.0,
+                -0.1,
+                0.0
+              ]
+            },
+            "scale": {
+              "from": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "rotation": {
+              "from": [
+                -90.0,
+                0.0,
+                0.0
+              ],
+              "degrees": [
+                360,
+                0,
+                0
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

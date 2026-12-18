@@ -1,0 +1,116 @@
+{
+  "id": "trinity:serina",
+  "version": "1.0.10",
+  "orientation_mode": "locked",
+  "layers": [
+    {
+      "id": "serina",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.019999999552965164,
+              "omega": 0.5,
+              "phi": 0.0
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 0.0
+          },
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          }
+        ]
+      },
+      "children": [],
+      "primitives": [
+        {
+          "type": "billboard",
+          "texture": "trinity:textures/halo/serina.png",
+          "size": [
+            1.0,
+            1.0
+          ],
+          "face_camera": false
+        }
+      ]
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4000000059604645,
+      0.30000001192092896
+    ],
+    "scale": 1.0
+  },
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "display_in_invisible": false,
+  "damping": {
+    "linearFactor": 0.5,
+    "angularFactor": 0.10000000149011612,
+    "maxLinearDistance": 1.0,
+    "maxAngularDegrees": 180.0,
+    "angularMomentumFactor": 0.30000001192092896,
+    "maxAngularMomentumDegrees": 45.0
+  },
+  "startup": {
+    "id_overrides": {
+      "serina": {
+        "segments": [
+          {
+            "duration": 0.5,
+            "easing": "ease_out_cubic",
+            "offset": {
+              "from": [
+                0.0,
+                -0.10000000149011612,
+                0.0
+              ]
+            },
+            "scale": {
+              "from": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          },
+          {
+            "duration": 0.10000000149011612,
+            "easing": "ease_out_cubic",
+            "scale": {
+              "from": [
+                1.100000023841858,
+                1.100000023841858,
+                1.100000023841858
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "shutdown": {}
+}

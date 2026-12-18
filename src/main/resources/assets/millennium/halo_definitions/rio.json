@@ -1,0 +1,125 @@
+{
+  "id": "millennium:rio",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "id": "ring",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "primitives": [
+        {
+          "type": "ring",
+          "texture": "millennium:textures/halo/black.png",
+          "size": [
+            0.2,
+            0.025
+          ],
+          "segments": 64
+        },
+        {
+          "type": "billboard",
+          "texture": "millennium:textures/halo/rio.png",
+          "size": [
+            0.3,
+            0.3
+          ]
+        }
+      ]
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 1.0
+  },
+  "damping": {
+    "linearFactor": 0.45,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0,
+    "angularMomentumFactor": 0.3,
+    "maxAngularMomentumDegrees": 45.0
+  },
+  "startup": {
+    "id_overrides": {
+      "ring": {
+        "segments": [
+          {
+            "duration": 0.5,
+            "easing": "ease_out_cubic",
+            "offset": {
+              "from": [
+                0.0,
+                -0.1,
+                0.0
+              ]
+            },
+            "scale": {
+              "from": [
+                0,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "duration": 0.1,
+            "easing": "ease_in_out_cubic",
+            "offset": {
+              "from": [
+                0,
+                0.01,
+                0.0
+              ]
+            },
+            "scale": {
+              "from": [
+                1.1,
+                1.1,
+                1.1
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

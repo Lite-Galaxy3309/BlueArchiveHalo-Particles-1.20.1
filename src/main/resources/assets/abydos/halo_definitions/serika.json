@@ -1,0 +1,113 @@
+{
+  "id": "abydos:serika",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "primitive": {
+        "type": "billboard",
+        "texture": "abydos:textures/halo/serika_0.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5,
+              "phi": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 0.5
+          }
+        ]
+      },
+      "primitive": {
+        "type": "billboard",
+        "texture": "abydos:textures/halo/serika_1.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 1.5
+  },
+  "damping": {
+    "linearFactor": 0.8,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0
+  }
+}

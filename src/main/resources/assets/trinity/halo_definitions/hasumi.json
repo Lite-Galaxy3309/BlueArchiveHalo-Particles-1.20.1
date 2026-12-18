@@ -1,0 +1,115 @@
+{
+  "id": "trinity:hasumi",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "id": "ring_down",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.02,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "scale": 1.5,
+      "primitive": {
+        "type": "billboard",
+        "texture": "trinity:textures/halo/hasumi_0.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "ring_up",
+      "position": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.02,
+              "omega": 0.5,
+              "phi": 1
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 1
+          }
+        ]
+      },
+      "scale": 1.5,
+      "primitive": {
+        "type": "billboard",
+        "texture": "trinity:textures/halo/hasumi_1.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 1.5
+  },
+  "damping": {
+    "linearFactor": 0.7,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0
+  }
+}

@@ -1,0 +1,15 @@
+name: BlueArchiveHaloParticles
+version: '${project.version}'
+main: com.minecraftwork.bluearchivehalo.BlueArchiveHaloPlugin
+api-version: '1.20'
+author: MinecraftWork
+description: Pure Paper particle implementation based on AzusaKe/Halo and AzusaKe/Ba-Halo-Definition; no client mod or resource pack required
+commands:
+  halo:
+    description: Configure your server-side particle halo
+    usage: /halo <list|use|visibility|mode|off|debug>
+    aliases: [halos, aura]
+permissions:
+  bluearchivehalo.use:
+    description: Use and configure your particle halo
+    default: true

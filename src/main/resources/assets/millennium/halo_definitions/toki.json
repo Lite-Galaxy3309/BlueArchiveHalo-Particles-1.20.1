@@ -1,0 +1,171 @@
+{
+  "id": "millennium:toki",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.8,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/toki_0.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.015,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.8,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5,
+              "phi": 0.5
+            }
+          ]
+        }
+      },
+      "glowing": false,
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/toki_1.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.03,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.8,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5,
+              "phi": 1.0
+            }
+          ]
+        }
+      },
+      "glowing": false,
+      "allow_mixin": true,
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/toki_2.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "position": [
+        0.0,
+        0.045,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 0.8,
+      "glowing": false,
+      "allow_mixin": true,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5,
+              "phi": 1.5
+            }
+          ]
+        }
+      },
+      "primitive": {
+        "type": "billboard",
+        "texture": "millennium:textures/halo/toki_3.png",
+        "size": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.4,
+      0.35
+    ],
+    "scale": 1.5
+  },
+  "damping": {
+    "linearFactor": 0.8,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0
+  }
+}

@@ -1,0 +1,30 @@
+MIT License
+
+Copyright (c) 2026 Lite-Galaxy3309
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+---
+
+## 第三方素材说明
+
+本作品包含角色光环定义与贴图，来源为 **AzusaKe** 的
+[Halo](https://github.com/AzusaKe/Halo) 与 [Ba-Halo-Definition](https://github.com/AzusaKe/Ba-Halo-Definition)
+（《蔚蓝档案》相关内容版权归 NEXON / Yostar 所有）。请以上游项目的授权条款为准。
+
+MIT 许可仅覆盖本仓库作者自行编写的部分。

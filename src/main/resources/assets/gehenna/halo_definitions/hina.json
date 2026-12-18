@@ -1,0 +1,1283 @@
+{
+  "id": "gehenna:hina",
+  "orientation_mode": "locked",
+  "allow_angular_momentum": true,
+  "hide_on_sleep": true,
+  "layers": [
+    {
+      "id": "main_ring",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 1.0
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "ring_outer",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": 1.0,
+          "animation": {
+            "offset": {
+              "y": [
+                {
+                  "function": "sin",
+                  "A": 0.01,
+                  "omega": 0.5,
+                  "phi": 1.0
+                }
+              ]
+            },
+            "rotation": {
+              "yaw": [
+                {
+                  "function": "linear",
+                  "start": 0.0,
+                  "speed": 3
+                }
+              ]
+            }
+          },
+          "primitives": [
+            {
+              "type": "ring",
+              "texture": "gehenna:textures/halo/hina_main_ring_outer.png",
+              "inner_texture": "gehenna:textures/halo/hina_main_ring_inner_side.png",
+              "size": [
+                0.3,
+                0.144
+              ],
+              "segments": 256
+            },
+            {
+              "type": "ring",
+              "texture": "gehenna:textures/halo/hina_main_ring_inner_side.png",
+              "inner_texture": "gehenna:textures/halo/hina_main_ring_inner.png",
+              "size": [
+                0.28,
+                0.144
+              ],
+              "segments": 256
+            }
+          ],
+          "children": [
+            {
+              "id": "ring_button",
+              "position": [
+                0.0,
+                -0.072,
+                0.0
+              ],
+              "rotation": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": 1.0,
+              "animation": {},
+              "primitive": {
+                "type": "billboard",
+                "texture": "gehenna:textures/halo/hina_main_ring_button.png",
+                "size": [
+                  0.6,
+                  0.6
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ring_black",
+      "position": [
+        0.0,
+        -0.12,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5,
+              "phi": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 0.5
+          }
+        ]
+      },
+      "primitive": {
+        "type": "ring",
+        "texture": "gehenna:textures/halo/hina_black_ring.png",
+        "size": [
+          0.2057,
+          0.018
+        ],
+        "segments": 64
+      }
+    },
+    {
+      "id": "ring_purple",
+      "position": [
+        0.0,
+        -0.17,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.5,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5,
+            "phi": 0.5
+          }
+        ]
+      },
+      "primitive": {
+        "type": "ring",
+        "texture": "gehenna:textures/halo/hina_purple_ring.png",
+        "size": [
+          0.108,
+          0.018
+        ],
+        "segments": 64
+      }
+    },
+    {
+      "id": "octahedrons",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": 1.0,
+      "animation": {
+        "offset": {
+          "y": [
+            {
+              "function": "sin",
+              "A": 0.01,
+              "omega": 0.5
+            }
+          ]
+        },
+        "glow": [
+          {
+            "function": "linear",
+            "start": 0.75,
+            "speed": 0.0
+          },
+          {
+            "function": "sin",
+            "A": 0.25,
+            "omega": 0.5
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "left_octahedron",
+          "position": [
+            -0.6,
+            -0.02,
+            0.0
+          ],
+          "rotation": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.14,
+          "children": [
+            {
+              "id": "left_octahedron_part_1",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_1_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_1.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_2",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_2_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_2.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_3",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_3_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_3.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_4",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_4_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_4.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_5",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_5_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_1.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_6",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_6_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_2.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_7",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_7_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_3.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "left_octahedron_part_8",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "left_octahedron_part_8_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_4.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "right_octahedron",
+          "position": [
+            0.6,
+            -0.02,
+            0.0
+          ],
+          "rotation": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "scale": 0.14,
+          "children": [
+            {
+              "id": "right_octahedron_part_1",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_1_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_1.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_2",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_2_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_2.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_3",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_3_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_3.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_4",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_4_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_short_4.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_5",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_5_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_1.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_6",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_6_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_2.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_7",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_7_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_3.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "right_octahedron_part_8",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "right_octahedron_part_8_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -1.413
+                  ],
+                  "rotation": [
+                    0,
+                    -173.27863066063,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_left_and_right_long_4.png",
+                    "size": [
+                      0.5,
+                      2.13600093633
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "down_octahedron",
+          "position": [
+            0.0,
+            -0.21,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "scale": 0.1,
+          "children": [
+            {
+              "id": "down_octahedron_part_1",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_1_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_2",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_2_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_3",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_3_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_4",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_4_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    0.0
+                  ],
+                  "rotation": [
+                    0,
+                    -19.47122063449,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      0.75
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_5",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_5_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -0.8835
+                  ],
+                  "rotation": [
+                    0,
+                    -166.7373239917,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      1.08972473589
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_6",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_6_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -0.8835
+                  ],
+                  "rotation": [
+                    0,
+                    -166.7373239917,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      1.08972473589
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_7",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -135
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_7_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -0.8835
+                  ],
+                  "rotation": [
+                    0,
+                    -166.7373239917,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      1.08972473589
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "down_octahedron_part_8",
+              "position": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                -45
+              ],
+              "scale": 1,
+              "animation": {},
+              "children": [
+                {
+                  "id": "down_octahedron_part_8_up",
+                  "position": [
+                    0.0,
+                    -0.1245,
+                    -0.8835
+                  ],
+                  "rotation": [
+                    0,
+                    -166.7373239917,
+                    0
+                  ],
+                  "scale": 1,
+                  "animation": {},
+                  "primitive": {
+                    "type": "billboard",
+                    "texture": "gehenna:textures/halo/hina_octahedron_down.png",
+                    "size": [
+                      0.5,
+                      1.08972473589
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "animation": {},
+  "positioning": {
+    "offset": [
+      0.0,
+      0.6,
+      0.4
+    ],
+    "scale": 0.8
+  },
+  "damping": {
+    "linearFactor": 0.5,
+    "angularFactor": 0.1,
+    "maxLinearDistance": 0.5,
+    "maxAngularDegrees": 180.0,
+    "angularMomentumFactor": 0.3,
+    "maxAngularMomentumDegrees": 45.0
+  },
+  "startup": {
+    "id_overrides": {}
+  }
+}
